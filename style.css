@@ -1,0 +1,82 @@
+
+        
+h1{
+    text-align: center;
+    margin-top: 60px;
+}
+.heads-button{
+    height: 120px;
+}
+.heads-button:hover{
+    animation:spin 3s;
+}
+.tails-button{
+    height: 120px;
+    margin-left: 20px;
+}
+.move-button{
+    background-color:transparent;
+    border: none;
+    cursor: pointer; 
+    margin-top: 30px;
+    
+}
+.reset-button{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    font-size: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.reset-button:hover{
+    background-color: rgb(70, 66, 66);
+}
+body{
+    font-family: 'Times New Roman', Times, serif ;
+    margin-left: 20px;
+    background-color: rgb(47, 211, 189);
+}
+.result{
+    font-size: 25px;
+    font-weight:bold;
+    margin-top: 20px;
+    text-align: center;
+}
+.move-icon{
+    height :50px;
+    margin-bottom: 0%;
+}
+.tags{
+    font-size: 20px;
+    margin-top: 0%;
+}
+.score{
+    margin-top: 50px;
+    font-size: 20px;
+    text-align: center;
+}
+.container {
+    display: flex;
+    justify-content: center;                         
+}
+.move{
+    display: flex;
+    justify-content: center; 
+}
+.parent-container{
+    border: 2px;
+}
+@keyframes spin {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}
+    
+
+       
+

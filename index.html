@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coin flip</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="parent-container">
+        <h1>CHOOSE HEADS OR TAILS</h1>
+        <div class = container>
+            <button class = "move-button" onclick="playgame('head')">
+            <img src="coin_images/head.png" class="heads-button">
+            </button>
+            <button class = "move-button" onclick="playgame('tail')">
+            <img src="coin_images/tail.png" class="heads-button">
+            </button>
+        </div>
+        <p class = 'js-result result'></p>
+        <div class="move">
+            <p class = "js-move"></p>
+        </div> 
+        <p class = 'js-score score'></p>
+        <button class = "js-reset-btn reset-button">Reset</button>
+        <br>
+        <div class = 'js-reset-confirmation'></div>
+
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
